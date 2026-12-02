@@ -55,4 +55,4 @@
         (p.src = d),
         g.parentNode.insertBefore(p, g),
         n.tdconv("init", e);
-})({ organization: "2467874", programId: "410895", program: false, element: "iframe" }, window, document);
+})({ organization: "945630", programId: "297465", program: false, element: "beacon" }, window, document);
